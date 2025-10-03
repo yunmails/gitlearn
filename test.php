@@ -3,3 +3,4 @@
 	echo "Loen is Beautiful<br>";
 	echo "actually, Loen is a Boy<br>";
         echo "hei,hei,hei";
+	echo "ji,ji,ji";
