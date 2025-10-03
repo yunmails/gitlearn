@@ -4,3 +4,4 @@
 	echo "actually, Loen is a Boy<br>";
         echo "hei,hei,hei";
 	echo "ji,ji,ji";
+	echo "ha, ha, ha";
